@@ -1,0 +1,47 @@
+product:
+  name: Etsy Handmade Pricing & Multi-Fee Margin Optimizer
+  slug: etsy-pricing-optimizer
+  stage: validation_instrument
+  one_sentence: >-
+    A single-page calculator that shows Etsy handmade sellers their real profit and hourly wage after materials, labor, Etsy fees, discounts, shipping, and offsite ads.
+
+audience:
+  primary: Independent handmade Etsy sellers
+  pain: >-
+    Sellers do not know whether their listed prices actually protect their desired hourly wage or net margin once Etsy's compounding fees, discounts, free shipping, and offsite ads are included.
+
+mvp_scope:
+  included:
+    - current-price profit breakdown
+    - reverse required-listing-price calculation
+    - materials/labor/packaging/shipping inputs
+    - Etsy fee preset with visible assumptions
+    - discount/free-shipping/offsite-ad scenario comparison
+    - email/waitlist or manual interest capture if approved
+  excluded_until_validated:
+    - Etsy API integration
+    - accounts and saved projects
+    - custom Stripe webhooks
+    - tax/accounting integrations
+    - automated logged-in posting
+
+allowed_claims:
+  - estimate Etsy fee impact using visible assumptions
+  - help sellers reason about target hourly wage and margin
+  - show how discounts/free shipping/offsite ads affect net profit
+  - no official Etsy affiliation
+
+forbidden_claims:
+  - guaranteed profit
+  - tax, legal, or accounting advice
+  - official Etsy approval or partnership
+  - exact fee correctness for every country/payment processor without user-selected assumptions
+  - automated business success
+
+validation_gates:
+  problem_resonance:
+    target: "100 targeted visits OR 20 direct community users; 25%+ calculator completion; 5+ qualitative comments"
+  monetizable_intent:
+    target: "10+ unlock/waitlist clicks OR 3+ premium-feature requests OR 1+ paid conversion if approved"
+  repeatable_acquisition:
+    target: "At least one channel produces repeatable targeted users without moderation/platform issues"

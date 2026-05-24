@@ -1,0 +1,19 @@
+payment:
+  status: disabled_until_explicit_user_approval
+  initial_validation_modes:
+    - waitlist
+    - unlock_intent_click
+    - manually reviewed Stripe Payment Link draft
+  candidate_pricing:
+    one_time_early_access: 8
+    monthly_scenario_pack: 5
+  approval_required_for:
+    - live Stripe links
+    - custom checkout or webhooks
+    - collecting payment credentials
+    - paid ads or spend
+    - public pricing claims beyond test copy
+  forbidden_without_approval:
+    - live payment capture
+    - recurring subscriptions
+    - refund/support policy claims

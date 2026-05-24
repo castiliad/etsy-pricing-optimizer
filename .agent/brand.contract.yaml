@@ -1,0 +1,25 @@
+brand:
+  product_name: Etsy Pricing Optimizer
+  positioning: "Profit clarity for handmade Etsy sellers before they list or discount."
+  tone:
+    - practical
+    - empathetic to creators
+    - clear about assumptions
+    - anti-hype
+  avoid:
+    - generic AI SaaS language
+    - fake testimonials
+    - fake revenue/user metrics
+    - official Etsy affiliation implications
+    - shame-based copy toward sellers
+
+copy_angles:
+  primary:
+    - "Know your real Etsy profit before you list."
+    - "See your real hourly wage after fees, discounts, and free shipping."
+    - "Reverse-calculate the price that protects your margin."
+  proof_needed:
+    - seller complaint quotes
+    - official fee-source links
+    - competitor gaps
+    - worked examples
